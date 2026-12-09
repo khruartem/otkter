@@ -29,7 +29,7 @@ import {
 const buyTicketsLinkChronics =
   "https://tickets.mos.ru/widget/visit?eventId=61367&agentId=museum56&date=2025-05-04";
 export const buyTicketsLinkEsenin =
-  "https://biletof.com/action/?ra=20043&frame=1&action=11787&place=47";
+  "https://biletof.com/choose/?ra=21115&elem=0&var=2&frame=1";
 export const buyTicketsLinkAmplitude =
   "https://litgost.timepad.ru/event/3308697/";
 export const buyTicketsLinkPegasus = "https://bilet.mos.ru/event/631755257/";
@@ -580,19 +580,19 @@ export const projects: TProject[] = [
         icon: "address",
         type: "about",
         label: "Адрес",
-        value: "РДК Ногинск, ул. Текстилей, 31",
+        value: "Ногинск, ДК «Богородский», ул. Текстилей, 31",
       },
       {
         icon: "date",
         type: "about",
         label: "Дата",
-        value: "06 октября, 19:00",
+        value: "07 января, 19:00",
       },
       {
         icon: "price",
         type: "about",
         label: "Цена",
-        value: "от 700 р.",
+        value: "от 500 р.",
       },
       {
         type: "artists",
@@ -811,8 +811,14 @@ export const projects: TProject[] = [
       {
         date: "06 октября, 19:00",
         premiere: false,
-        current: true,
+        current: false,
         where: "РДК Ногинск",
+      },
+      {
+        date: "07 января, 19:00",
+        premiere: false,
+        current: true,
+        where: "ДК «Богородский»",
       },
     ],
   },
@@ -1207,8 +1213,8 @@ export const projects: TProject[] = [
     type: "hero",
     kind: "projects",
     title: "«Есенин. Жизнь в стихах»",
-    shortText: "06 октября | 19:00",
-    startTs: "2026-10-06 19:00",
+    shortText: "07 января | 19:00",
+    startTs: "2027-01-06 19:00",
     image:
       "https://storage.yandexcloud.net/otkter-bucket/hero/december/esenin.avif",
     icon: "",
